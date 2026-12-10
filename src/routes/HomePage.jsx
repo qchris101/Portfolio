@@ -13,7 +13,7 @@ export default function HomePage() {
        Junior React focused engineer, with a deep motivation to build React 
           web applications.
       </p>
-      <Link to="/projects" className="btn outline-3 p-2 rounded">
+      <Link to="/projects" className="btn outline-3 p-2 rounded hover:bg-primary">
       
       <button className="btn btn-primary">Check Out some of my Work!</button>
       </Link>
